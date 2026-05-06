@@ -1,0 +1,39 @@
+{% extends 'base.html' %} {% block content %}
+
+<div class="row justify-content-center">
+  <div class="col-md-6 col-lg-5">
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h3 class="text-center mb-3">Choose User</h3>
+
+        <p class="text-muted text-center">Select who is using this device.</p>
+
+        <form method="post">
+          {% csrf_token %}
+
+          <div class="d-grid gap-3">
+            <button
+              type="submit"
+              name="username"
+              value="Ishwor"
+              class="btn btn-primary btn-lg"
+            >
+              Ishwor
+            </button>
+
+            <button
+              type="submit"
+              name="username"
+              value="Salina"
+              class="btn btn-success btn-lg"
+            >
+              Salina
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

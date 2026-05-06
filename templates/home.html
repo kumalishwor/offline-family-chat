@@ -1,0 +1,25 @@
+{% extends 'base.html' %} {% block content %}
+
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-6">
+    <div class="card shadow-sm">
+      <div class="card-body text-center p-5">
+        <h1 class="mb-3">Offline Family Chat</h1>
+
+        <p class="lead">
+          A private local chat app for family members using Django.
+        </p>
+
+        <p class="text-muted">
+          This app will work on the same Wi-Fi or hotspot without internet.
+        </p>
+
+        <a href="{% url 'select_user' %}" class="btn btn-primary mt-3">
+          Start Chat
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
